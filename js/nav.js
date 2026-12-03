@@ -4,7 +4,10 @@
 // ==========================================================
 
 // N4: Open and close the menu when the Menu button is clicked
-
-
+whenClicked(".nav-toggle", function() {
+    classToggle(".main-nav", "open");
+    classListToggle(".main-nav", "open");
+    aria-expandedToggle(".nav-toggle");
+}
 // S2 (stretch): Close the menu after a link is clicked
 
