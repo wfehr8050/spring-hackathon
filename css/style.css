@@ -173,14 +173,14 @@ main > section {
    ========================================================== */
 
 /* L1: Track cards              My choice: __grid___ */
-.track-grid .track {
+.track-grid {
   display: grid;
 grid-template-columns: repeat(3, 1fr);
 gap: 24px;
 }
 
 /* L2: Schedule rows            My choice: ___flex__ */
- .schedule-list li {
+ .schedule-list  {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -189,14 +189,14 @@ gap: 24px;
  }
 
 /* L3: Past winners gallery     My choice: ___grid_ */
- .winners-grid .tile {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+ .winners-grid {
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+ gap: 16px;
  }
 
 /* L4: Sponsor row              My choice: __flex__ */
- .sponsor-row .sponsor {
+ .sponsor-row{
   display: flex;
   justify-content: center;
   align-items: center;
@@ -208,13 +208,30 @@ gap: 24px;
    ========================================================== */
 
 /* M1: Flexible images */
-
+@media (max-width: 600px) {
+  .img {
+  max-width: 100%;
+  height: auto;
+}
+}
 
 /* M2: Track cards, mobile-first */
-
+@media (min-width: 600px) {
+  .track-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
 
 /* M3: Gallery, mobile-first */
-
+@media (min-width: 900px) {
+  .winners-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
 
 /* ==========================================================
    PART 3: NAVIGATION
